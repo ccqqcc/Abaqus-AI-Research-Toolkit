@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400">
+<rect width="720" height="400" fill="white"/>
+<g font-family="sans-serif" font-size="15" fill="#163453">
+<text x="80" y="30" font-weight="bold">SYNTHETIC - NOT A SIMULATION | maximum recorded load 100 N</text>
+<text x="10" y="58">Load (N)</text><text x="72" y="80" text-anchor="end">100</text>
+<path d="M80 75 V320 H640" stroke="#163453" fill="none"/>
+<polyline points="80.000,320.000 192.000,173.000 304.000,99.500 416.000,124.000 528.000,75.000 640.000,148.500" stroke="#05736e" fill="none" stroke-width="3"/>
+<text x="65" y="340">0</text><text x="640" y="340" text-anchor="middle">0.05</text>
+<text x="360" y="358" text-anchor="middle">Stroke (mm)</text>
+<text x="80" y="386">Maximum at endpoint: False | Review before interpretation</text>
+</g></svg>

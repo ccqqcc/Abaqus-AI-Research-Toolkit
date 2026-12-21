@@ -1,0 +1,40 @@
+*Heading
+One element elastic compression, mm N MPa
+*Node
+1,0,0,0
+2,12,0,0
+3,12,12,0
+4,0,12,0
+5,0,0,12
+6,12,0,12
+7,12,12,12
+8,0,12,12
+*Element,type=C3D8,elset=SOLID
+1,1,2,3,4,5,6,7,8
+*Nset,nset=TOP
+5,6,7,8
+*Nset,nset=BOT
+1,2,3,4
+*Solid Section,elset=SOLID,material=ELASTIC
+,
+*Material,name=ELASTIC
+*Elastic
+24000.,0.20
+*Boundary
+BOT,3,3
+1,1,2
+2,2,2
+*Step,name=LOAD,nlgeom=NO
+*Static
+0.1,1.,1.e-8,0.1
+*Boundary
+TOP,3,3,-0.012
+*Output,field,frequency=1
+*Node Output
+U,RF
+*Element Output
+S,E
+*Output,history,frequency=1
+*Energy Output
+ALLWK,ALLIE,ALLSE
+*End Step

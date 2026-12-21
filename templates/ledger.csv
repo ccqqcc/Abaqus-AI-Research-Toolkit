@@ -1,0 +1,1 @@
+case_id,attempt,phase,job,input_sha256,solver_version,cpus,memory,start_utc,end_utc,exit_code,sta_status,dat_errors,msg_errors,warning_review,last_step,last_frame_value,odb_sha256,decision,reason
